@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Curation Desk">
+  <rect width="64" height="64" rx="10" fill="#fffaf0"/>
+  <path fill="#385c6b" d="M14 12h36v40H14z"/>
+  <path fill="#f0c36b" d="M19 18h26v14H19z"/>
+  <path fill="#e7f4ef" d="M20 38h13v8H20z"/>
+  <path fill="#fffaf0" d="M37 38h8v8h-8z"/>
+</svg>
